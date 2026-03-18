@@ -1,0 +1,264 @@
+/* client/src/css/OrderPage.css */
+
+.order-page {
+  padding-top: 100px;
+  min-height: 100vh;
+  background: var(--dark);
+  padding-bottom: 80px;
+}
+
+.order-page__hero {
+  background: linear-gradient(135deg, #0d0d0d, #0d1a05);
+  padding: 40px 0 32px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 48px;
+}
+
+.order-page__hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: 3px;
+}
+
+.order-page__hero h1 span { color: var(--red); }
+
+/* ─── Layout ─────────────────────────────────────────────────────────────── */
+.order-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 32px;
+  align-items: start;
+}
+
+/* ─── Form ───────────────────────────────────────────────────────────────── */
+.order-form {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+}
+
+.order-form h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+  color: white;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.order-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  background: #242424;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  color: white;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-group select option { background: #242424; }
+
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: var(--text-dim); }
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--red);
+  outline: none;
+}
+
+/* ── Payment options ── */
+.payment-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.payment-option {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.payment-option:hover { border-color: rgba(255,255,255,0.2); color: white; }
+
+.payment-option.selected {
+  border-color: var(--red);
+  background: rgba(228,0,43,0.1);
+  color: white;
+}
+
+.payment-option__icon { font-size: 1.3rem; margin-bottom: 4px; display: block; }
+
+/* ─── Order items review ─────────────────────────────────────────────────── */
+.order-review {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  position: sticky;
+  top: 90px;
+}
+
+.order-review h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.order-review__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.order-review__img {
+  width: 52px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.order-review__item-name {
+  flex: 1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+}
+
+.order-review__item-qty {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.order-review__item-price {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+.order-review__total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  padding-top: 14px;
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+.order-review__total span:last-child {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  color: var(--yellow);
+}
+
+/* ─── Submit button ──────────────────────────────────────────────────────── */
+.order-form__submit {
+  width: 100%;
+  background: var(--red);
+  color: white;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.order-form__submit:hover {
+  background: var(--red-dark);
+  box-shadow: 0 6px 20px var(--red-glow);
+  transform: translateY(-2px);
+}
+
+.order-form__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ─── Success state ──────────────────────────────────────────────────────── */
+.order-success {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.order-success__icon { font-size: 4rem; margin-bottom: 16px; }
+
+.order-success h2 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  color: #4ade80;
+  margin-bottom: 12px;
+}
+
+.order-success p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 400px;
+  margin: 0 auto 28px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .order-page__layout { grid-template-columns: 1fr; }
+  .order-review { position: static; }
+  .order-form__row { grid-template-columns: 1fr; }
+  .payment-options { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,156 @@
+/* client/src/css/FoodCard.css */
+
+.food-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(228, 0, 43, 0.2);
+  border-color: rgba(228, 0, 43, 0.3);
+}
+
+/* ─── Image Container ────────────────────────────────────────────────────── */
+.food-card__img-wrap {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background: #141414;
+}
+
+.food-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.food-card:hover .food-card__img {
+  transform: scale(1.08);
+}
+
+/* Badge (Popular / Featured) */
+.food-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--red);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.food-card__badge--yellow {
+  background: var(--yellow);
+  color: #111;
+}
+
+/* Rating pill */
+.food-card__rating {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+  color: var(--yellow);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 195, 0, 0.3);
+}
+
+/* ─── Card Body ──────────────────────────────────────────────────────────── */
+.food-card__body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.food-card__name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 1px;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.food-card__desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* ─── Footer (price + button) ────────────────────────────────────────────── */
+.food-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  gap: 8px;
+}
+
+.food-card__price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  color: var(--yellow);
+  line-height: 1;
+}
+
+.food-card__price sub {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  vertical-align: middle;
+}
+
+.food-card__add-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--red);
+  color: white;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+  border: none;
+  white-space: nowrap;
+}
+
+.food-card__add-btn:hover {
+  background: var(--red-dark);
+  transform: scale(1.05);
+  box-shadow: 0 4px 14px var(--red-glow);
+}
+
+.food-card__add-btn:active {
+  transform: scale(0.97);
+}
+
+/* Added animation */
+.food-card__add-btn.added {
+  background: #22c55e;
+}
