@@ -87,21 +87,10 @@ Create a .env file in the server folder and add:
 PORT=5000
 MONGO_URI=your_mongodb_connection
 OPENAI_API_KEY=your_openai_key
-📸 Screenshots
 
-Add your project screenshots here
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4dbb5a6f-953b-432d-aaae-01dcb7017c3d" />
 
-🌟 Future Improvements
 
-💳 Online payment integration
-
-📱 Mobile responsiveness improvements
-
-📊 Advanced analytics dashboard
-
-🍟 More food categories
-
-🤝 Contributing
 
 Contributions are welcome!
 Feel free to fork this repository and submit a pull request.
